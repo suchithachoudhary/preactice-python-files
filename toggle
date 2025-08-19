@@ -1,0 +1,5 @@
+
+#toggle ith bit means we will be appliing the XOR operatoro  nth bits nd (1<<i) 
+n=int(input())
+i=int(input())
+print(n^(1<<i))
